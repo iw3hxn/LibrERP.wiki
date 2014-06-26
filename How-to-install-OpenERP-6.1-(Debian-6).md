@@ -506,19 +506,21 @@ Configure the permissions, settings and start the service:
 
 Webkit configuration
 
-```apt-get remove wkhtmltopdf```
+```bash
+apt-get remove wkhtmltopdf
 
-```apt-get install bzip2```
+apt-get install bzip2
 
-```cd /tmp```
+cd /tmp
 
-```wget https://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.11.0_rc1-static-amd64.tar.bz2```
+wget https://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.11.0_rc1-static-amd64.tar.bz2
 
-```tar xvjf wkhtmltopdf-0.11.0_rc1-static-amd64.tar.bz2```
+tar xvjf wkhtmltopdf-0.11.0_rc1-static-amd64.tar.bz2
 
-```mv wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf```
+mv wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf
 
-```chmod +x /usr/local/bin/wkhtmltopdf```
+chmod +x /usr/local/bin/wkhtmltopdf
+```
 
 In the OpenERP database: `Settings -> Customization -> Low Level Objects -> System parameter`, define the key named webkit_path with value `/usr/local/bin/wkhtmltopdf`.
 
