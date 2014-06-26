@@ -69,7 +69,7 @@ su - openerp -s /bin/bash -c "/opt/openerp/server/openerp-server -s -c /opt/open
 
 and change it to suit your needs, like for example:
 
-```python
+```ini
 [options]
 ## Server startup config - Common options
 # Admin password for creating, restoring and backing up databases
