@@ -1,7 +1,8 @@
 Install the PostgreSQL database and set the user openerp as superuser:
 
 ```bash
-apt-get install postgresql su - postgres -c "createuser -s openerp" 2> /dev/null || true```
+apt-get install postgresql su - postgres -c "createuser -s openerp" 2> /dev/null || true
+```
 
 Install the OpenERP dependencies:
 
@@ -15,13 +16,14 @@ apt-get install python-dateutil python-feedparser python-gdata python-ldap pytho
 Install the last gdata-python-client version from [http://code.google.com/p/gdata-python-client/downloads/list](http://code.google.com/p/gdata-python-client/downloads/list)
 
 ```bash
-wget http://gdata-python-client.googlecode.com/files/gdata-2.0.18.tar.gz tar zxvf gdata-2.0.18.tar.gz```
+wget http://gdata-python-client.googlecode.com/files/gdata-2.0.18.tar.gz tar zxvf gdata-2.0.18.tar.gz
+```
 
 ```cd gdata-2.0.18/ python setup.py install```
 
 ## Install OpenERP 6.1 from the launchpad OCB trunk
 
-Download the most recent files from launchpad.net repository and place them in ```/opt/openerp```:
+Download the most recent files from launchpad.net repository and place them in `/opt/openerp`:
 
 ```su - openerp```
 
@@ -52,7 +54,8 @@ Download the most recent files from launchpad.net repository and place them in `
 Create the full configuration file:
 
 ```bash
-su - openerp -s /bin/bash -c "/opt/openerp/server/openerp-server -s -c /opt/openerp/openerp-server.conf"```
+su - openerp -s /bin/bash -c "/opt/openerp/server/openerp-server -s -c /opt/openerp/openerp-server.conf"
+```
 
 (CTRL+C)
 
