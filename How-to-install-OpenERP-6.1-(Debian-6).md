@@ -436,8 +436,11 @@ Create the symlink to enable the site:
 Configure Aeroo Reports
 
 ```cd /opt/openerp/libaeroo/aeroolib```
+
 ```python ./setup.py install```
+
 ```aptitude install openoffice.org python-genshi python-cairo python-openoffice python-uno```
+
 ```nano /etc/init.d/office_init```
 
 with a content like:
