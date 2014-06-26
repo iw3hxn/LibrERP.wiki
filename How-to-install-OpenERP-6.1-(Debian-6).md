@@ -1,6 +1,7 @@
 Install the PostgreSQL database and set the user openerp as superuser:
 
-```apt-get install postgresql su - postgres -c "createuser -s openerp" 2> /dev/null || true```
+```bash
+apt-get install postgresql su - postgres -c "createuser -s openerp" 2> /dev/null || true```
 
 Install the OpenERP dependencies:
 
@@ -13,7 +14,8 @@ apt-get install python-dateutil python-feedparser python-gdata python-ldap pytho
 
 Install the last gdata-python-client version from [http://code.google.com/p/gdata-python-client/downloads/list](http://code.google.com/p/gdata-python-client/downloads/list)
 
-```wget http://gdata-python-client.googlecode.com/files/gdata-2.0.18.tar.gz tar zxvf gdata-2.0.18.tar.gz```
+```bash
+wget http://gdata-python-client.googlecode.com/files/gdata-2.0.18.tar.gz tar zxvf gdata-2.0.18.tar.gz```
 
 ```cd gdata-2.0.18/ python setup.py install```
 
@@ -49,7 +51,8 @@ Download the most recent files from launchpad.net repository and place them in `
 
 Create the full configuration file:
 
-```su - openerp -s /bin/bash -c "/opt/openerp/server/openerp-server -s -c /opt/openerp/openerp-server.conf"```
+```bash
+su - openerp -s /bin/bash -c "/opt/openerp/server/openerp-server -s -c /opt/openerp/openerp-server.conf"```
 
 (CTRL+C)
 
@@ -493,7 +496,9 @@ exit 0
 Configure the permissions, settings and start the service:
 
 ```chmod 0755 /etc/init.d/office_init```
+
 ```update-rc.d office_init defaults```
+
 ```/etc/init.d/office_init start```
 
 Webkit configuration
