@@ -1,3 +1,8 @@
+# **This guide is out of date, please use the Automatic installation of Librerp ( https://github.com/iw3hxn/LibrERP/wiki/Automatic-installation-of-Librerp )**
+
+--------------------------------------------------------------------------------
+
+
 Install the PostgreSQL database and set the user openerp as superuser:
 
 ```bash
